@@ -1,2 +1,2 @@
-def sub(a, b):
-    return a * b *c
+def mul(a, b):
+    return a * b
